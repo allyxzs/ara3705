@@ -1,0 +1,33 @@
+{
+ "n": 3705,
+ "name": "Weeks & Weekdays Cycle Planner",
+ "function": "plans cycles over calendar weeks from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#34d399",
+ "layout": "pilltop",
+ "port": 37050,
+ "defaults": [
+  84.0,
+  7.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  12.0,
+  87.0,
+  102.0,
+  12.43
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#34d399\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#34d399\" opacity=\".85\"/></svg>"
+}
